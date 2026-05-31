@@ -1,7 +1,7 @@
 package org.taller;
 
 public class Animal {
-    protected String especie;
+    private String especie;
 
     public Animal(String especie) {
         this.especie = especie;
